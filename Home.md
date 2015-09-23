@@ -1,6 +1,8 @@
 Πύλες πληρωμών για Woocommerce των Τράπεζα Πειραιώς και Εθνικής Τράπεζας.
 Μπορείτε να εγκαταστήσετε στο Wordpress site σας απευθείας μέσα από το αποθετήριο του Wordpress.
+  
 Το Plugin της Τράπεζας Πειραιώς μπορείτε να το βρείτε [εδώ](https://wordpress.org/plugins/woo-payment-gateway-piraeus-bank-greece/)
+  
 To Plugin της Εθνικής Τράπεζας μπορείτε να βρείτε εδώ.
   
 
