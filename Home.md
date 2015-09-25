@@ -4,7 +4,7 @@
   
 Το Plugin της Τράπεζας Πειραιώς μπορείτε να το βρείτε [εδώ](https://wordpress.org/plugins/woo-payment-gateway-piraeus-bank-greece/)
   
-To Plugin της Εθνικής Τράπεζας μπορείτε να βρείτε εδώ.
+To Plugin της Εθνικής Τράπεζας μπορείτε να βρείτε [εδώ](https://wordpress.org/plugins/woo-payment-gateway-national-bank-greece/).
   
 
 # Απαιτήσεις #
